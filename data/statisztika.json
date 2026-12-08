@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026-11-30",
+  "frissitve": "2026-12-08",
   "anyagkoltseg_szint_2015": {
     "cim": "Lakásépítés anyagköltség-indexe (2015 = 100)",
     "forras": "KSH 18.1.1.11",
@@ -373,10 +373,6 @@
     ],
     "havi": [
       {
-        "ho": "márc.",
-        "ertek": 3.2
-      },
-      {
         "ho": "ápr.",
         "ertek": 3.2
       },
@@ -403,11 +399,15 @@
       {
         "ho": "okt.",
         "ertek": 2.4
+      },
+      {
+        "ho": "nov.",
+        "ertek": 1.6
       }
     ],
     "utolso": {
-      "honap": "2026. október",
-      "ertek": 2.4
+      "honap": "2026. november",
+      "ertek": 1.6
     }
   },
   "fajlagos_koltseg": {
