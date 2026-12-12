@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026-12-08",
+  "frissitve": "2026-12-12",
   "anyagkoltseg_szint_2015": {
     "cim": "Lakásépítés anyagköltség-indexe (2015 = 100)",
     "forras": "KSH 18.1.1.11",
@@ -470,11 +470,11 @@
     "epuletek": 4.4,
     "url": "https://www.ksh.hu/stadat_files/ara/hu/ara0061.html",
     "termeles": {
-      "honap": "2026. szeptember",
-      "termeles": -5.6,
-      "uj_szerzodesek": -34.5,
-      "kumulalt_idoszak": "2026. január–szeptember",
-      "kumulalt": 0.0
+      "honap": "2026. október",
+      "termeles": 3.0,
+      "uj_szerzodesek": -39.1,
+      "kumulalt_idoszak": "2026. január–október",
+      "kumulalt": 0.4
     },
     "termeles_url": "https://www.ksh.hu/stadat_files/epi/hu/epi0013.html"
   }
