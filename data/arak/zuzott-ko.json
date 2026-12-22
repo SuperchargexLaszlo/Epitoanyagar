@@ -68,6 +68,16 @@
       "valasz": "Kérj írásos ajánlatot legalább 3 helyről, és kérdezz rá a szállítási díjra, a raklapdíjra és arra, hogy az ár bruttó vagy nettó. Nagyobb tételnél a tüzépek gyakran adnak kedvezményt."
     }
   ],
+  "reszletek": [
+    {
+      "cim": "Mennyi zúzott kő kell egy kocsibeállóhoz, és mennyibe kerül?",
+      "szoveg": "<p>Vegyünk egy 3 × 10 méteres kocsibeállót 20 cm vastag Z 0/22–0/32 alappal. Ez 6 m³, vagyis 1,6 t/m³-rel számolva 9,6 tonna. Ugyanez az anyag a forrásainkban szereplő árakon, szállítás nélkül:</p><div class=\"overflow-x-auto\"><table class=\"min-w-full bg-white border border-gray-200 rounded-lg shadow-sm my-4\"><thead class=\"bg-gray-50\"><tr><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Hol veszed?</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Ár</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">9,6 tonna</th></tr></thead><tbody><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Bánya, andezit (Colas, Szob)</td><td class=\"px-4 py-2 text-sm text-gray-800\">4 699 Ft/t</td><td class=\"px-4 py-2 text-sm text-gray-800\">45 110 Ft</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Bánya, andezit (Colas, Tállya)</td><td class=\"px-4 py-2 text-sm text-gray-800\">5 461 Ft/t</td><td class=\"px-4 py-2 text-sm text-gray-800\">52 426 Ft</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Kereskedő (Kő és Homok Kft.)</td><td class=\"px-4 py-2 text-sm text-gray-800\">7 480 Ft/t</td><td class=\"px-4 py-2 text-sm text-gray-800\">71 808 Ft</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Tüzép, dolomit (Puhi-Tárnok)</td><td class=\"px-4 py-2 text-sm text-gray-800\">9 233 Ft/t</td><td class=\"px-4 py-2 text-sm text-gray-800\">88 637 Ft</td></tr></tbody></table></div><p>A legolcsóbb bánya és a tüzép között 43 526 Ft a különbség. Ennyivel kerülhet többe a bányából a fuvar, hogy még megérje. Néhány tonnánál ezért gyakran a közeli tüzép jön ki jobban, teljes teherautónál a bánya.</p><p>Hengerlés közben az anyag tömörödik, ezért a 20 cm-es kész réteghez a kiszámolt mennyiségnél többet kell rendelni. A ráhagyást a kivitelezővel egyeztesd, mert az altalajtól is függ.</p>"
+    },
+    {
+      "cim": "Z 0/22, Z 0/32 vagy nemes zúzalék?",
+      "szoveg": "<p>A jelölésben a két szám a legkisebb és a legnagyobb szemcse milliméterben. A <strong>Z 0/22 és 0/32</strong> poros résszel együtt érkezik: a finom szemcsék kitöltik a hézagokat, ettől lesz hengerlés után kemény az alap. A <strong>nemes zúzalékból (NZ)</strong> kiszitálták a port és az apró szemet, ezért átengedi a vizet, viszont magától nem áll össze.</p><p>Ennek ára van: ugyanannál a bányánál az NZ 22/32 több mint kétszer annyiba kerül, mint a Z 0/22 (Szob: 10 795 és 4 699 Ft/t bruttó). Teherhordó alapba ezért fölösleges nemes zúzalékot venni. Drénrétegbe, díszburkolatnak, sárfogónak viszont az való.</p>"
+    }
+  ],
   "forrasok": [
     {
       "bolt": "Colas Északkő – Tállya (andezit)",

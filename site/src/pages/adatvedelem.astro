@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const canonicalURL = 'https://epitoanyagar.hu/adatvedelem/';
+const schema = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Adatvédelmi tájékoztató', inLanguage: 'hu', url: canonicalURL });
+---
+<BaseLayout title="Adatvédelmi tájékoztató | Építőanyag ár" description="Milyen adatot kezel az epitoanyagar.hu az űrlapnál és a hirdetéseknél, és milyen jogaid vannak." canonicalURL={canonicalURL} schema={schema}>
+  <div class="max-w-3xl mx-auto px-4 py-10 text-gray-700 leading-relaxed szoveg">
+    <nav class="text-sm text-gray-500 mb-4"><a href="/" class="hover:underline">Főoldal</a> › Adatvédelmi tájékoztató</nav>
+    <h1 class="text-3xl font-bold text-gray-900 mb-4">Adatvédelmi tájékoztató</h1>
+    <p>Hatályos: 2026. december 22.. Regisztráció, hírlevél és saját látogatásmérés nincs az oldalon.</p>
+    <h2>Ki kezeli az adatokat?</h2>
+    <p>A(z) epitoanyagar.hu üzemeltetője és az adatok kezelője <strong>Ökrös László</strong>. Elérhetőség: <a href="mailto:hello@onlinemarketinglab.hu">hello@onlinemarketinglab.hu</a>, vagy a <a href="/kapcsolat/">kapcsolati űrlap</a>.</p>
+
+    <h2>Mi történik, ha írsz nekünk?</h2>
+    <p>Az űrlapon megadott nevet, e-mail-címet, témát és üzenetet arra használjuk, hogy válaszoljunk (GDPR 6. cikk (1) bekezdés f) pont: jogos érdek a megkeresések megválaszolásához). Az üzenetet egy Cloudflare-en futó továbbító juttatja el az üzemeltető postafiókjába. Hírlevelet nem küldünk, az adatot nem adjuk el, és nem használjuk másra. A levelezést addig őrizzük meg, amíg az ügy lezárásához kell; kérésre előbb is töröljük.</p>
+
+    <h2>Hirdetések és sütik</h2>
+    <p>Az oldal fenntartását hirdetések szolgálják, ezért minden oldalon betöltődik a <strong>Google AdSense</strong> kódja. A Google és hirdetési partnerei sütiket vagy hasonló azonosítókat használhatnak a hirdetések megjelenítéséhez, méréséhez, és ha ehhez hozzájárulsz, a személyre szabásukhoz (GDPR 6. cikk (1) bekezdés a) pont).</p><ul><li>A Google leírása arról, hogyan használja a partneroldalakról kapott adatokat: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a></li><li>A személyre szabott hirdetések kikapcsolása: <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a></li><li>A sütiket a böngésződ beállításaiban bármikor törölheted vagy letilthatod.</li></ul>
+
+    <h2>Tárhely és szervernaplók</h2>
+    <p>Az oldalt a Netlify, Inc., illetve a Cloudflare, Inc. hálózata szolgálja ki. A lekérés technikai adatait (IP-cím, időpont, megnyitott oldal, böngésző típusa) a szolgáltató naplózza a működés és a biztonság érdekében (jogos érdek). A betűtípust a Google Fonts szerveréről tölti be a böngésződ, ezért az IP-címed ehhez a Google-höz is eljut. Ezek a cégek amerikai, ezért az adat az Európai Unión kívülre is kerülhet.</p>
+
+    <h2>Milyen jogaid vannak?</h2>
+    <p>Kérheted, hogy tájékoztassunk a rólad kezelt adatokról, hogy javítsuk vagy töröljük őket, hogy korlátozzuk a kezelésüket, és tiltakozhatsz is ellene. A hozzájárulásodat bármikor visszavonhatod. Írj a(z) <a href="mailto:hello@onlinemarketinglab.hu">hello@onlinemarketinglab.hu</a> címre, egy hónapon belül válaszolunk. Panaszt a Nemzeti Adatvédelmi és Információszabadság Hatóságnál tehetsz (<a href="https://www.naih.hu" rel="noopener">naih.hu</a>), és bírósághoz is fordulhatsz.</p>
+  </div>
+</BaseLayout>
+<style is:global>
+  .szoveg h2 { font-size: 1.25rem; font-weight: 700; color: #111827; margin: 1.75rem 0 .5rem; }
+  .szoveg p { margin-bottom: .9rem; }
+  .szoveg ul { list-style: disc; padding-left: 1.25rem; margin-bottom: .9rem; }
+  .szoveg a { color: #1d4ed8; text-decoration: underline; }
+</style>

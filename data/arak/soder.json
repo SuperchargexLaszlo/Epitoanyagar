@@ -68,6 +68,16 @@
       "valasz": "Kérj írásos ajánlatot legalább 3 helyről, és kérdezz rá a szállítási díjra, a raklapdíjra és arra, hogy az ár bruttó vagy nettó. Nagyobb tételnél a tüzépek gyakran adnak kedvezményt."
     }
   ],
+  "reszletek": [
+    {
+      "cim": "Tonna vagy köbméter? Így hasonlíts össze két sóderárat",
+      "szoveg": "<p>A bányák tonnára, a fuvarosok sokszor köbméterre adnak árat, ráadásul az egyik nettó, a másik bruttó. Az alábbi táblában mindent ugyanarra hoztunk: bruttó ár egy köbméter sóderre, 1,85 t/m³-rel átszámolva.</p><div class=\"overflow-x-auto\"><table class=\"min-w-full bg-white border border-gray-200 rounded-lg shadow-sm my-4\"><thead class=\"bg-gray-50\"><tr><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Forrás</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Kiírt ár</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Bruttó Ft/m³</th></tr></thead><tbody><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Kő és Homok Kft., bánya, 0/24</td><td class=\"px-4 py-2 text-sm text-gray-800\">nettó 2 635 Ft/t</td><td class=\"px-4 py-2 text-sm text-gray-800\">6 188</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Basaltker, Darnózseli, 0/16</td><td class=\"px-4 py-2 text-sm text-gray-800\">nettó 3 305 Ft/t</td><td class=\"px-4 py-2 text-sm text-gray-800\">7 764</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Transzkavics, mosott, 0/24</td><td class=\"px-4 py-2 text-sm text-gray-800\">nettó 5 130 Ft/t</td><td class=\"px-4 py-2 text-sm text-gray-800\">12 053</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Sóderexpress, Budapest, 0/24</td><td class=\"px-4 py-2 text-sm text-gray-800\">nettó 9 449 Ft/m³</td><td class=\"px-4 py-2 text-sm text-gray-800\">12 000</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Puhi-Tárnok, tüzép, 0/24</td><td class=\"px-4 py-2 text-sm text-gray-800\">nettó 6 990 Ft/t</td><td class=\"px-4 py-2 text-sm text-gray-800\">16 422</td></tr></tbody></table></div><p>A kiírt számok alapján a Sóderexpress látszik a legdrágábbnak, átszámolva viszont olcsóbb, mint a tüzépi tonnaár. Ajánlatkérésnél három kérdés kell: tonna vagy köbméter, nettó vagy bruttó, és benne van-e a fuvar.</p>"
+    },
+    {
+      "cim": "Mennyi sóder kell a betonhoz?",
+      "szoveg": "<p>Házilag kevert betonhoz köbméterenként nagyjából egy köbméter (1,8–1,9 tonna) sóderrel számolnak, mert a cement és a víz a szemcsék közti hézagokat tölti ki. Egy 5 × 4 méteres, 10 cm vastag aljzat 2 m³ beton, vagyis kb. 3,7 tonna sóder. Az oldalon szereplő 5 300 Ft-os átlagáron ez 19 610 Ft, szállítás nélkül.</p><p>Ekkora mennyiségnél a fuvar könnyen többe kerül, mint maga az anyag. Kérdezd meg a legkisebb szállítható mennyiséget is, és vesd össze a <a href=\"/beton-ara/\" class=\"text-blue-600 hover:underline\">kész beton árával</a>: néhány köbméternél a mixer a kézi keverés idejét is megspórolja.</p>"
+    }
+  ],
   "forrasok": [
     {
       "bolt": "Kő és Homok Kft. (bánya)",

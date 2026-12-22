@@ -55,7 +55,6 @@ export function termekSchema(opts: {
       highPrice: opts.max,
       offerCount: opts.ajanlatDb,
       availability: 'https://schema.org/InStock',
-      priceValidUntil: '2026-12-31',
     },
   };
 }

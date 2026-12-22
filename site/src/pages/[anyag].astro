@@ -78,6 +78,21 @@ const kapcsolodo = anyagok
   .filter((a: any) => a.kategoria === anyag.kategoria && a.slug !== anyag.slug)
   .slice(0, 6);
 
+// Forrásösszevetés: csak az azonos alapegységben megadott árakat hasonlítjuk össze.
+const alapEgyseg = (e: string) => e.replace(/\s*\(.*?\)/g, '').trim();
+const osszevetheto = forrasok
+  .filter((f: any) => f.ar && alapEgyseg(f.egyseg) === alapEgyseg(egyseg))
+  .sort((a: any, b: any) => a.ar - b.ar);
+const osszevetes = osszevetheto.length >= 4 ? {
+  db: osszevetheto.length,
+  olcso: osszevetheto[0],
+  draga: osszevetheto[osszevetheto.length - 1],
+  arany: osszevetheto[osszevetheto.length - 1].ar / osszevetheto[0].ar,
+  kozepso: osszevetheto.length % 2
+    ? osszevetheto[(osszevetheto.length - 1) / 2].ar
+    : (osszevetheto[osszevetheto.length / 2 - 1].ar + osszevetheto[osszevetheto.length / 2].ar) / 2,
+} : null;
+
 // Opcionális, anyag-specifikus mélytartalom
 const reszletek = Array.isArray(arData.reszletek) ? arData.reszletek : [];
 ---
@@ -116,6 +131,20 @@ const reszletek = Array.isArray(arData.reszletek) ? arData.reszletek : [];
 
     <h2 class="text-2xl font-semibold text-gray-800 mb-3">Aktuális {nevLower} árlista</h2>
     <PriceTable variansok={arData.variansok} egyseg={egyseg} />
+
+    {osszevetes && (
+      <section class="mt-8 text-gray-700 leading-relaxed">
+        <h2 class="text-2xl font-semibold text-gray-800 mb-3">Mekkora a különbség a kereskedők között?</h2>
+        <p class="mb-3">
+          {osszevetes.db} ajánlatot tudtunk azonos mértékegységben összevetni. A legalacsonyabb {huf(osszevetes.olcso.ar)} {rEgyseg} ({osszevetes.olcso.bolt}), a legmagasabb {huf(osszevetes.draga.ar)} {rEgyseg} ({osszevetes.draga.bolt}), a középső érték {huf(osszevetes.kozepso)} {rEgyseg}.
+        </p>
+        <p>
+          {osszevetes.arany >= 2
+            ? 'Ekkora szórást már nem a bolt árazása okoz, hanem az, hogy más a termék: eltér a méret, a minőség vagy a kiszerelés. Az oldal alján lévő forrástáblában a termék pontos neve is ott van, azt hasonlítsd össze, ne csak az árat.'
+            : `A két szélső ár között ${huf((osszevetes.arany - 1) * 100)}% az eltérés. Hasonló termékeknél ezt a különbséget a szállítási díj könnyen felülírja, ezért mindig a házhoz vitt végösszeget kérd.`}
+        </p>
+      </section>
+    )}
 
     {reszletek.length > 0 && (
       <div class="mt-8 space-y-6">

@@ -68,6 +68,16 @@
       "valasz": "Kérj írásos ajánlatot legalább 3 helyről, és kérdezz rá a szállítási díjra, a raklapdíjra és arra, hogy az ár bruttó vagy nettó. Nagyobb tételnél a tüzépek gyakran adnak kedvezményt."
     }
   ],
+  "reszletek": [
+    {
+      "cim": "Mennyibe kerül egy 3 × 4 méteres előtető fedése?",
+      "szoveg": "<p>12 m² víztiszta üregkamrás lap, az oldalon szereplő átlagárakkal, profilok és csavarok nélkül:</p><div class=\"overflow-x-auto\"><table class=\"min-w-full bg-white border border-gray-200 rounded-lg shadow-sm my-4\"><thead class=\"bg-gray-50\"><tr><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Vastagság</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Ár</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">12 m²</th></tr></thead><tbody><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">4 mm</td><td class=\"px-4 py-2 text-sm text-gray-800\">3 600 Ft/m²</td><td class=\"px-4 py-2 text-sm text-gray-800\">43 200 Ft</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">10 mm</td><td class=\"px-4 py-2 text-sm text-gray-800\">6 500 Ft/m²</td><td class=\"px-4 py-2 text-sm text-gray-800\">78 000 Ft</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">16 mm</td><td class=\"px-4 py-2 text-sm text-gray-800\">9 000 Ft/m²</td><td class=\"px-4 py-2 text-sm text-gray-800\">108 000 Ft</td></tr></tbody></table></div><p>A valóságban táblát veszel, nem négyzetmétert. A Skandináv Fatelep 105 × 300 cm-es, 10 mm-es táblája 20 363 Ft. A 4 méter széles tetőre ebből négy kell, ez 81 452 Ft, és 20 cm-t le kell vágni. Ha a szarufákat eleve a tábla szélességéhez osztod ki, nincs vágás, és a toldás is alátámasztásra esik.</p>"
+    },
+    {
+      "cim": "Mire figyelj, ha két ajánlat között nagy a különbség?",
+      "szoveg": "<ul class=\"list-disc pl-6\"><li><strong>UV-védelem.</strong> 1UV: csak az egyik oldal védett, és ennek kell felfelé néznie. 2UV: mindegy, hogyan teszed fel. A védett oldalt a fólia felirata jelzi, ezért csak beépítéskor húzd le.</li><li><strong>Falak száma.</strong> Azonos vastagságnál a több kamra merevebb és jobban szigetel, de kevesebb fényt enged át. A források között 2 falú és 7 falú lap is van.</li><li><strong>Bolt típusa.</strong> Ugyanaz a 10 mm-es vastagság szaküzletben 5 900–6 900 Ft/m², barkácsáruházban 8 799 Ft/m² volt.</li></ul><p>A kamráknak függőlegesen, a lejtés irányába kell futniuk, hogy a bejutó pára kifolyjon.</p>"
+    }
+  ],
   "forrasok": [
     {
       "bolt": "Tetőfedők Boltja",

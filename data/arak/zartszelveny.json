@@ -73,6 +73,16 @@
       "valasz": "Kérj írásos ajánlatot legalább 3 helyről, és kérdezz rá a szállítási díjra, a raklapdíjra és arra, hogy az ár bruttó vagy nettó. Nagyobb tételnél a tüzépek gyakran adnak kedvezményt."
     }
   ],
+  "reszletek": [
+    {
+      "cim": "Ne méterre, kilóra hasonlíts: mennyit ér valójában egy szál?",
+      "szoveg": "<p>A zártszelvény ára szinte teljesen az acél tömegét követi. Egyetlen kereskedő (Tolnay Vasker) négy méretének bruttó árát átszámoltuk kilóra, 7 850 kg/m³ sűrűséggel, éles sarkokkal számolva:</p><div class=\"overflow-x-auto\"><table class=\"min-w-full bg-white border border-gray-200 rounded-lg shadow-sm my-4\"><thead class=\"bg-gray-50\"><tr><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Méret</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">6 m-es szál</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Tömeg</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Ár kilónként</th></tr></thead><tbody><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">20×20×2</td><td class=\"px-4 py-2 text-sm text-gray-800\">3 460 Ft</td><td class=\"px-4 py-2 text-sm text-gray-800\">6,8 kg</td><td class=\"px-4 py-2 text-sm text-gray-800\">510 Ft/kg</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">40×40×2</td><td class=\"px-4 py-2 text-sm text-gray-800\">7 675 Ft</td><td class=\"px-4 py-2 text-sm text-gray-800\">14,3 kg</td><td class=\"px-4 py-2 text-sm text-gray-800\">536 Ft/kg</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">60×40×2</td><td class=\"px-4 py-2 text-sm text-gray-800\">9 765 Ft</td><td class=\"px-4 py-2 text-sm text-gray-800\">18,1 kg</td><td class=\"px-4 py-2 text-sm text-gray-800\">540 Ft/kg</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">60×60×3</td><td class=\"px-4 py-2 text-sm text-gray-800\">17 290 Ft</td><td class=\"px-4 py-2 text-sm text-gray-800\">32,2 kg</td><td class=\"px-4 py-2 text-sm text-gray-800\">537 Ft/kg</td></tr></tbody></table></div><p>Méterre nézve a 60×60×3 ötször annyiba kerül, mint a 20×20×2, kilóra viszont szinte azonosak. Ha tehát egy ajánlat jóval 510–540 Ft/kg fölött jön ki, kérdezz rá, miért: vágást, horganyzást vagy szállítást is felszámolhattak. Ha jóval alatta, nézd meg a falvastagságot, mert könnyen lehet, hogy 1,5 mm-es a 2 mm helyett.</p>"
+    },
+    {
+      "cim": "6 méteres szálban gondolkodj",
+      "szoveg": "<p>A kereskedők jellemzően egész, 6 méteres szálat adnak el. Egy 1,8 méter magas kerítésoszlopból így három jön ki egy szálból, 60 cm marad. Ha 2,1 méteres oszlopot tervezel, már csak kettő, és 1,8 méter a hulladék.</p><p>40×40×2-es anyagnál (7 675 Ft/szál) ez oszloponként 2 558 Ft vagy 3 838 Ft. Húsz oszlopnál, egész szálakkal számolva 7 vagy 10 szál kell: 53 725 Ft, illetve 76 750 Ft. Vásárlás előtt rajzold fel, melyik darab melyik szálból jön ki.</p>"
+    }
+  ],
   "forrasok": [
     {
       "bolt": "Tolnay Vasker (Páty)",

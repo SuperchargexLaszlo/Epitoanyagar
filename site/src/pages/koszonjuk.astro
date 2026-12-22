@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const canonicalURL = 'https://epitoanyagar.hu/koszonjuk/';
+const schema = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Megkaptuk az üzeneted', inLanguage: 'hu', url: canonicalURL });
+---
+<BaseLayout title="Üzenet elküldve | Építőanyag ár" description="Megkaptuk az üzeneted." canonicalURL={canonicalURL} schema={schema} noindex={true}>
+  <div class="max-w-3xl mx-auto px-4 py-10 text-gray-700 leading-relaxed szoveg">
+    <nav class="text-sm text-gray-500 mb-4"><a href="/" class="hover:underline">Főoldal</a> › Megkaptuk az üzeneted</nav>
+    <h1 class="text-3xl font-bold text-gray-900 mb-4">Megkaptuk az üzeneted</h1>
+    <p>Köszönjük! Ha kérdeztél, a megadott e-mail-címre válaszolunk. Árhibánál előbb a forrást nézzük meg, és utána javítjuk az oldalt.</p>
+    <p><a href="/">Vissza az árakhoz</a></p>
+  </div>
+</BaseLayout>
+<style is:global>
+  .szoveg h2 { font-size: 1.25rem; font-weight: 700; color: #111827; margin: 1.75rem 0 .5rem; }
+  .szoveg p { margin-bottom: .9rem; }
+  .szoveg ul { list-style: disc; padding-left: 1.25rem; margin-bottom: .9rem; }
+  .szoveg a { color: #1d4ed8; text-decoration: underline; }
+</style>

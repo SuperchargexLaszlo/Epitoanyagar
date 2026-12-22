@@ -131,3 +131,12 @@ Formátum: `[DÁTUM] [SPRINT-X] LEÍRÁS`
 
 - `BaseLayout.astro`: AdSense script (`ca-pub-3457398490348460`, `is:inline`) a `<head>`-ben, így minden oldalon betöltődik.
 - Új: `site/public/ads.txt` (`google.com, pub-3457398490348460, DIRECT, f08c47fec0942fa0`).
+
+---
+
+## 2026-12-22 Üzemeltetői oldalak és számpéldák
+
+- Új: `/impresszum/`, `/adatvedelem/`, `/kapcsolat/` (űrlap), `/koszonjuk/` (noindex), `/modszertan/`, `/rolunk/`; a láblécben link és üzemeltető.
+- Anyagoldalak: „Mekkora a különbség a kereskedők között?” blokk, a forrásokból számolva (legalább 4 azonos egységű ár esetén).
+- Számpéldák (`reszletek`) a zúzott kő, sóder, trapézlemez, zártszelvény és polikarbonát oldalon. Az árak a `forrasok` mezőből valók: árfrissítéskor ezeket is át kell nézni.
+- A JSON-LD-ből kikerült a rögzített `priceValidUntil` dátum.

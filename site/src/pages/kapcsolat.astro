@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const canonicalURL = 'https://epitoanyagar.hu/kapcsolat/';
+const schema = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ContactPage', name: 'Kapcsolat', inLanguage: 'hu', url: canonicalURL });
+---
+<BaseLayout title="Kapcsolat | Építőanyag ár" description="Hibás ár, hiányzó anyag vagy kérdés? Írj az epitoanyagar.hu üzemeltetőjének." canonicalURL={canonicalURL} schema={schema}>
+  <div class="max-w-3xl mx-auto px-4 py-10 text-gray-700 leading-relaxed szoveg">
+    <nav class="text-sm text-gray-500 mb-4"><a href="/" class="hover:underline">Főoldal</a> › Kapcsolat</nav>
+    <h1 class="text-3xl font-bold text-gray-900 mb-4">Kapcsolat</h1>
+    <p>Ha egy ár elavult, hiányzik egy anyag, vagy kereskedőként jeleznéd a saját áraidat, itt megteheted. Hibás árnál az oldal címe és a helyes ár forrása segít a legtöbbet.</p>
+    <form name="kapcsolat" method="POST" action="https://urlap.okroslaszlo.workers.dev/" class="bg-white border border-gray-200 rounded-2xl p-6 space-y-4 mb-8">
+      <input type="hidden" name="form-name" value="kapcsolat" />
+      <input type="hidden" name="_next" value="/koszonjuk/" />
+      <input type="hidden" name="_honeypot" value="bot-field" />
+      <p class="hidden" aria-hidden="true"><label>Ezt hagyd üresen <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+      <div><label for="nev" class="block text-sm font-semibold mb-1">Név</label><input id="nev" name="nev" type="text" required autocomplete="name" class="w-full border border-gray-300 rounded-lg px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-600" /></div>
+      <div><label for="email" class="block text-sm font-semibold mb-1">E-mail-cím</label><input id="email" name="email" type="email" required autocomplete="email" class="w-full border border-gray-300 rounded-lg px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-600" /></div>
+      <div><label for="tema" class="block text-sm font-semibold mb-1">Téma</label>
+        <select id="tema" name="tema" class="w-full border border-gray-300 rounded-lg px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-600">
+          <option>Hibás vagy elavult ár</option>
+          <option>Hiányzó anyag</option>
+          <option>Kereskedő vagyok, árat küldenék</option>
+          <option>Egyéb</option>
+        </select></div>
+      <div><label for="uzenet" class="block text-sm font-semibold mb-1">Üzenet</label><textarea id="uzenet" name="uzenet" rows="6" required class="w-full border border-gray-300 rounded-lg px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea></div>
+      <label class="flex gap-2 items-start text-sm"><input type="checkbox" required class="mt-1" /><span>Elolvastam az <a href="/adatvedelem/" class="text-blue-700 underline">adatvédelmi tájékoztatót</a>.</span></label>
+      <button type="submit" class="bg-blue-700 text-white font-semibold px-5 py-3 rounded-xl hover:bg-blue-800">Üzenet küldése</button>
+    </form>
+    <p>Üzemeltető: Ökrös László, <a href="mailto:hello@onlinemarketinglab.hu">hello@onlinemarketinglab.hu</a>. Rendelést és ajánlatkérést nem tudunk teljesíteni, mert nem forgalmazunk építőanyagot.</p>
+  </div>
+</BaseLayout>
+<style is:global>
+  .szoveg h2 { font-size: 1.25rem; font-weight: 700; color: #111827; margin: 1.75rem 0 .5rem; }
+  .szoveg p { margin-bottom: .9rem; }
+  .szoveg ul { list-style: disc; padding-left: 1.25rem; margin-bottom: .9rem; }
+  .szoveg a { color: #1d4ed8; text-decoration: underline; }
+</style>

@@ -68,6 +68,16 @@
       "valasz": "Kérj írásos ajánlatot legalább 3 helyről, és kérdezz rá a szállítási díjra, a raklapdíjra és arra, hogy az ár bruttó vagy nettó. Nagyobb tételnél a tüzépek gyakran adnak kedvezményt."
     }
   ],
+  "reszletek": [
+    {
+      "cim": "Példa: 40 m² trapézlemez szállítással",
+      "szoveg": "<p>Kisebb tetőnél a négyzetméterár félrevezet, mert a kiszállítás fix díj. Két gyártó közölt áraiból, színes T18 lemezre:</p><div class=\"overflow-x-auto\"><table class=\"min-w-full bg-white border border-gray-200 rounded-lg shadow-sm my-4\"><thead class=\"bg-gray-50\"><tr><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Tétel</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">Trapezlemezes.hu</th><th class=\"px-4 py-2 text-left text-sm font-semibold text-gray-700\">BL Trapéz</th></tr></thead><tbody><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Lemez, 40 m²</td><td class=\"px-4 py-2 text-sm text-gray-800\">40 × 2 640 = 105 600 Ft</td><td class=\"px-4 py-2 text-sm text-gray-800\">40 × 2 781 = 111 240 Ft</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Kiszállítás (bruttó)</td><td class=\"px-4 py-2 text-sm text-gray-800\">19 990 Ft</td><td class=\"px-4 py-2 text-sm text-gray-800\">22 733 Ft</td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Összesen</td><td class=\"px-4 py-2 text-sm text-gray-800\"><strong>125 590 Ft</strong></td><td class=\"px-4 py-2 text-sm text-gray-800\"><strong>133 973 Ft</strong></td></tr><tr class=\"border-t border-gray-100\"><td class=\"px-4 py-2 text-sm text-gray-800\">Egy m² szállítással</td><td class=\"px-4 py-2 text-sm text-gray-800\">3 140 Ft</td><td class=\"px-4 py-2 text-sm text-gray-800\">3 349 Ft</td></tr></tbody></table></div><p>A fuvar négyzetméterenként 500–570 forintot tesz hozzá. 250 m² fölött az egyik gyártónál ez el is tűnik. Ha a szomszéddal együtt rendelsz, vagy magad hozod el, ennyit spórolsz.</p>"
+    },
+    {
+      "cim": "Mitől olcsó a 2 000 Ft-os lemez?",
+      "szoveg": "<p>A 2 000–2 240 Ft/m² körüli ajánlatok a forrásainkban <strong>II. osztályú</strong> vagy akciós lemezek voltak. Ez jelenthet színeltérést, karcot vagy bizonytalan bevonatvastagságot. Fészerre, ideiglenes kerítésre jó vétel. Lakóház tetejére csak akkor, ha a kereskedő írásban megmondja, mi a hibája és mire vállal garanciát.</p><p>Két ajánlatot akkor lehet összevetni, ha a lemezvastagság (0,45 vagy 0,5 mm), a bevonat és a számlázott szélesség is egyezik. Az utolsó azért fontos, mert a táblák átfedik egymást: a fizetett négyzetméter több, mint amennyi tetőt lefed.</p>"
+    }
+  ],
   "forrasok": [
     {
       "bolt": "Trapezlemezes.hu (gyártó)",

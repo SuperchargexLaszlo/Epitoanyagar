@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const canonicalURL = 'https://epitoanyagar.hu/rolunk/';
+const schema = JSON.stringify({ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Rólunk', inLanguage: 'hu', url: canonicalURL });
+---
+<BaseLayout title="Rólunk | Építőanyag ár" description="Ki és hogyan gyűjti az epitoanyagar.hu árait, miért raktuk ki a forrásokat, és mire nem jó az oldal." canonicalURL={canonicalURL} schema={schema}>
+  <div class="max-w-3xl mx-auto px-4 py-10 text-gray-700 leading-relaxed szoveg">
+    <nav class="text-sm text-gray-500 mb-4"><a href="/" class="hover:underline">Főoldal</a> › Rólunk</nav>
+    <h1 class="text-3xl font-bold text-gray-900 mb-4">Rólunk</h1>
+    <p>Az epitoanyagar.hu azért készült, mert építőanyagból árat találni könnyű, összehasonlíthatót nehéz. Az egyik tüzép nettó árat ír ki, a másik bruttót, a bánya tonnára számol, a fuvaros köbméterre, a webáruház pedig csak a kosárban mutatja a szállítást. Mi ezeket közös mértékegységre hozzuk, és minden anyagnál kitesszük, honnan van az ár.</p>
+    <h2>Ki működteti?</h2>
+    <p>Az oldalt Ökrös László üzemelteti. Az oldalon nem lehet rendelni, a kereskedőkhöz vezető linkek sima hivatkozások, nem jutalékosak. Az oldalt hirdetések tartják fenn.</p>
+    <h2>Mire jó, és mire nem?</h2>
+    <ul>
+      <li>Jó arra, hogy egy kapott ajánlatról eldöntsd, reális-e.</li>
+      <li>Jó előzetes költségbecsléshez: a leggyakoribb anyagoknál számpéldát is adunk.</li>
+      <li>Nem jó végleges költségvetéshez. Ahhoz írásos ajánlat kell, házhoz szállítva, a te mennyiségedre.</li>
+      <li>A városi oldalak becslések, nem helyi boltok árai. Hogy hogyan készülnek, azt a <a href="/modszertan/">módszertanban</a> leírtuk.</li>
+    </ul>
+    <h2>Találtál hibát?</h2>
+    <p>Az árak gyorsan elavulnak. Ha eltérést látsz, <a href="/kapcsolat/">írd meg</a> a forrással együtt, és átnézzük.</p>
+  </div>
+</BaseLayout>
+<style is:global>
+  .szoveg h2 { font-size: 1.25rem; font-weight: 700; color: #111827; margin: 1.75rem 0 .5rem; }
+  .szoveg p { margin-bottom: .9rem; }
+  .szoveg ul { list-style: disc; padding-left: 1.25rem; margin-bottom: .9rem; }
+  .szoveg a { color: #1d4ed8; text-decoration: underline; }
+</style>
