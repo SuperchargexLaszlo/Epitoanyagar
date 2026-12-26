@@ -1,0 +1,55 @@
+name: Élesítés (Cloudflare Pages)
+
+# Az oldal 2026. december 22. óta a Cloudflare Pagesen fut, feltöltéses projektként, ezért a
+# push magában nem frissíti. Ez a workflow építi fel és tölti fel: kézi pushnál, az Actions
+# fülről indítva, és a KSH- meg az árfrissítés után.
+#
+# Kell hozzá a CLOUDFLARE_API_TOKEN titok (Settings > Secrets and variables > Actions),
+# Cloudflare Pages: Edit joggal. Amíg nincs megadva, a feltöltés figyelmeztetéssel kimarad.
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "data/**", ".github/workflows/elesites.yml"]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: elesites
+  cancel-in-progress: false
+
+jobs:
+  elesites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: a66c95a680d63db3b77106fa33701f9d
+    steps:
+      # A hívó workflow az imént commitolt, ezért az ág legfrissebb állapota kell, nem az indító commit.
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Build
+        working-directory: site
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Feltöltés
+        working-directory: site
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::Hiányzik a CLOUDFLARE_API_TOKEN titok, az oldal nem frissült."
+            exit 0
+          fi
+          npx --yes wrangler@4 pages deploy dist --project-name epitoanyagar-hu --branch main

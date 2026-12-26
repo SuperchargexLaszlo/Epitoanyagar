@@ -12,6 +12,8 @@ permissions:
 jobs:
   update-prices:
     runs-on: ubuntu-latest
+    outputs:
+      valtozott: ${{ steps.commit.outputs.valtozott }}
     steps:
       - name: Repo checkout
         uses: actions/checkout@v4
@@ -28,6 +30,7 @@ jobs:
         run: python scraper/scraper.py
 
       - name: Változások commitolása
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -35,7 +38,15 @@ jobs:
             git add data/
             git commit -m "chore: havi árfrissítés ($(date -u +%Y-%m-%d))"
             git push
-            echo "Árak frissítve és pusholva – a Netlify újraépíti az oldalt."
+            echo "valtozott=true" >> "$GITHUB_OUTPUT"
+            echo "Árak frissítve és pusholva, az elesites feladat kiteszi."
           else
             echo "Nincs változás az áradatokban."
           fi
+
+  # A botként küldött push nem indít másik workflow-t, ezért innen hívjuk az élesítést.
+  elesites:
+    needs: update-prices
+    if: needs.update-prices.outputs.valtozott == 'true'
+    uses: ./.github/workflows/elesites.yml
+    secrets: inherit
